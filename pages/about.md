@@ -2,6 +2,7 @@
 layout: default
 title: About
 permalink: /info/
+portfolio_page: true
 ---
 
 <section class="info-shell">
@@ -10,7 +11,6 @@ permalink: /info/
       <img src="{{ '/assets/jd/jd_gardner.jpg' | relative_url }}" alt="Peregrine falcon" data-media>
     </figure>
     <div class="about-intro">
-      <p class="quote-rotator" data-quote-rotator aria-live="polite"></p>
       <div class="about-links" aria-label="Contact links">
         <a class="about-links__item" href="mailto:jdgardner92@gmail.com" aria-label="Email JD Gardner">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -64,4 +64,6 @@ permalink: /info/
       </article>
     {% endfor %}
   </div>
+
+  <blockquote class="quote-rotator" data-quote-rotator></blockquote>
 </section>

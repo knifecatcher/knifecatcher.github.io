@@ -11,7 +11,7 @@ layout: default
 
 <article class="project-detail">
   <section class="project-hero" data-reveal>
-    <figure class="project-hero__media{% if page.hero_embed %} project-hero__media--embed{% endif %}">
+    <figure class="project-hero__media">
       {% if page.hero_embed %}
         <iframe src="{{ page.hero_embed }}" title="{{ page.title }} hero video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
       {% elsif hero_ext == 'mp4' or hero_ext == 'webm' %}

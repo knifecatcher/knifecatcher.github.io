@@ -1,6 +1,6 @@
 ---
 title: Meta Orion
-order: 9
+order: 5
 summary: Built a high-impact demo for Meta Orion glasses in a compressed timeframe, helping shape the product's trajectory and contributing UI patterns integrated into the platform.
 summary_items:
   - Large holographic displays that let you use the real world as your canvas

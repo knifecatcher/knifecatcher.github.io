@@ -1,6 +1,6 @@
 ---
-title: Emoji
-order: 8
+title: iOS Emoji
+order: 10
 summary: iOS emoji for Unicode 13 and 14 at Apple. Even at a tiny scale, these assets need to read instantly, feel emotionally legible, and still belong to the larger Apple visual system.
 thumb: /assets/emoji/emoji_thumbnail.webm
 hero: /assets/emoji/emoji_header.jpg

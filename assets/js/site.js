@@ -67,6 +67,10 @@ const activateVideo = (video) => {
       video.addEventListener("canplay", attemptPlay, { once: true });
     }
     video.load();
+    const startTime = Number(video.dataset.videoStart);
+    if (Number.isFinite(startTime) && startTime > 0) {
+      video.currentTime = startTime;
+    }
     return;
   }
 
@@ -288,5 +292,52 @@ if (quoteRotator) {
     "The magic is non-negotiable.",
   ];
   const randomIndex = Math.floor(Math.random() * quotes.length);
-  quoteRotator.textContent = quotes[randomIndex];
+  const quote = quotes[randomIndex];
+  quoteRotator.textContent = quote;
+
+  if (supportsHover && !prefersReducedMotion && typeof quoteRotator.animate === "function") {
+    const readableQuote = document.createElement("span");
+    readableQuote.className = "quote-rotator__readable";
+    readableQuote.textContent = quote;
+
+    const animatedQuote = document.createElement("span");
+    animatedQuote.setAttribute("aria-hidden", "true");
+
+    quote.split(" ").forEach((word, index) => {
+      if (index > 0) animatedQuote.append(" ");
+
+      const wordSpan = document.createElement("span");
+      wordSpan.className = "quote-rotator__word";
+
+      for (const character of word) {
+        const letter = document.createElement("span");
+        letter.className = "quote-rotator__letter";
+        const glyph = document.createElement("span");
+        glyph.textContent = character;
+        letter.append(glyph);
+        wordSpan.append(letter);
+      }
+
+      animatedQuote.append(wordSpan);
+    });
+
+    quoteRotator.replaceChildren(readableQuote, animatedQuote);
+    animatedQuote.addEventListener("pointerover", (event) => {
+      if (event.pointerType !== "mouse" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      const letter = event.target.closest(".quote-rotator__letter");
+      const glyph = letter?.firstElementChild;
+      if (!glyph || glyph.getAnimations().length > 0) return;
+
+      glyph.animate(
+        [
+          { transform: "translateY(0)" },
+          { transform: "translateY(-0.13em)", offset: 0.35 },
+          { transform: "translateY(0.025em)", offset: 0.78 },
+          { transform: "translateY(0)" }
+        ],
+        { duration: 300, easing: "ease-out" }
+      );
+    });
+  }
 }

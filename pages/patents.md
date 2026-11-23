@@ -2,32 +2,26 @@
 layout: default
 title: Patents
 permalink: /patents/
+portfolio_page: true
 ---
 
 <style>
-  .patents-shell {
-    display: grid;
-    gap: 1rem;
-    width: min(100%, 1168px);
-    margin: 0 auto;
-  }
-
   .patent-card {
     position: relative;
   }
 
   .patents-grid {
     column-count: 2;
-    column-gap: 0.9rem;
+    column-gap: 1rem;
     padding: 0;
   }
 
   .patent-card {
     display: block;
     width: 100%;
-    margin: 0 0 0.9rem;
+    margin: 0 0 1rem;
     padding: 1.1rem;
-    border: 1px solid rgba(23, 18, 15, 0.1);
+    border: 1px solid var(--portfolio-outline);
     border-radius: 18px;
     background: var(--surface-strong);
     break-inside: avoid;
@@ -63,10 +57,10 @@ permalink: /patents/
 
   .patent-card h2 {
     margin: 0;
-    font-family: "Playfair Display", serif;
     font-size: 1.65rem;
-    font-weight: 400;
-    line-height: 1.02;
+    font-weight: 500;
+    letter-spacing: -0.035em;
+    line-height: 1.12;
   }
 
   @media (max-width: 900px) {

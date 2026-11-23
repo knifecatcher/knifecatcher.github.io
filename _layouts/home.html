@@ -12,12 +12,12 @@ layout: default
     {% else %}
       {% assign thumb_url = thumb_src | relative_url %}
     {% endif %}
-    <article class="project-card project-card--{{ project.tile }}" data-reveal>
+    <article class="project-card project-card--{{ project.tile }}{% if project.tile_fit == 'contain' %} project-card--contain{% endif %}" data-reveal>
       <a class="project-card__link" href="{{ project.url | relative_url }}" aria-label="{{ project.title }}">
         <div class="project-card__media">
           {% if thumb_ext == 'mp4' or thumb_ext == 'webm' %}
             <img class="project-card__poster project-card__poster--mobile" src="{{ project.hero | relative_url }}" alt="{{ project.title }} preview" loading="lazy" data-media>
-            <video class="project-card__video project-card__video--desktop" muted loop playsinline preload="metadata" aria-label="{{ project.title }} preview" data-hover-video>
+            <video class="project-card__video project-card__video--desktop"{% if project.thumb_poster %} poster="{{ project.thumb_poster | relative_url }}"{% endif %}{% if project.thumb_start %} data-video-start="{{ project.thumb_start }}"{% endif %} muted loop playsinline preload="metadata" aria-label="{{ project.title }} preview" data-hover-video>
               <source src="{{ thumb_url }}" type="video/{{ thumb_ext }}">
             </video>
           {% else %}

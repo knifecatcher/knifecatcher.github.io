@@ -1,6 +1,6 @@
 ---
 title: Pixar Animation Studios
-order: 2
+order: 4
 summary: Feature film and VR work spanning Cars 3, Incredibles 2, Coco, and Coco VR, Pixar's first VR release.
 thumb: /assets/pixar/pixar_thumbnail.webm
 hero: /assets/pixar/pixar_logo.jpg

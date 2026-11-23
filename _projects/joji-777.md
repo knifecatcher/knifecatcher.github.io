@@ -1,6 +1,6 @@
 ---
 title: Joji - 777
-order: 7
+order: 9
 summary: 'Collaboration with <a href="https://moosajee.co/" target="_blank" rel="noopener noreferrer">Saad Moosajee</a> for Joji''s track <i>777</i> from the album <i>Nectar</i>.<br>Winner of the <a href="https://www.oneclub.org/adcawards/showcase/100th/-item/40708" target="_blank" rel="noopener noreferrer">ADC Awards Bronze Cube</a>.'
 thumb: /assets/joji/joji_thumbnail.webm
 hero: /assets/joji/joji_11.jpg

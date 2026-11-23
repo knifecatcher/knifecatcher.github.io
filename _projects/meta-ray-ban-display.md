@@ -1,6 +1,6 @@
 ---
 title: Meta Ray-Ban Display
-order: 1
+order: 3
 summary: Prototyped interactions for Ray-Ban Meta smart glasses display experiences, exploring EMG-based input via the Meta Neural Band to shape gesture-driven UI.
 summary_items:
   - Meta Ray-Ban Display and the Meta Neural Band are a huge leap forward in wearable tech.

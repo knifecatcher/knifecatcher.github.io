@@ -1,8 +1,10 @@
 ---
 title: Ray-Ban Meta
-order: 6
+order: 1
 summary: Prototyped software for Ray-Ban Meta smart glasses to evaluate product direction, balancing user value with technical feasibility across capture, audio, and AI experiences.
-thumb: /assets/rayBanMeta/metaGlasses_thumbnail.webm
+thumb: /assets/rayBanMeta/rbm_render.webm
+thumb_poster: /assets/rayBanMeta/rbm_render_poster.jpg
+thumb_start: 1.7
 hero: /assets/rayBanMeta/rbm_ask.jpg
 year: "2022-2026"
 client: Meta

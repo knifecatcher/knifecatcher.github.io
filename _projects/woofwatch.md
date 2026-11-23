@@ -1,6 +1,6 @@
 ---
 title: WoofWatch
-order: 10
+order: 7
 summary: '<a href="https://woofwatchgame.com/" target="_blank" rel="noopener noreferrer">WoofWatch</a> is a work-in-progress game I''ve been solo developing for several years.<br>It''s an action-packed roguelike where you play as one of 12 unique mech-suited-dogs, each with their own special ability, battling through a procedurally generated Pastel City with endless equipment combinations and a clean, polished art style.<br>Capsule illustration by <a href="https://www.mollystanard.com/" target="_blank" rel="noopener noreferrer">Molly Stanard</a>.'
 thumb: /assets/woofwatch/woofwatch_thumbnail.webm
 hero: /assets/woofwatch/woofwatch_header.jpg

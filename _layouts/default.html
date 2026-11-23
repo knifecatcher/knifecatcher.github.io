@@ -26,21 +26,18 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/x-icon" href="{{ '/favicon.ico?v=2' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
 </head>
-<body class="template-{{ page.layout | default: 'default' }}">
+<body class="template-{{ page.layout | default: 'default' }}{% if page.portfolio_page %} portfolio-page{% endif %}">
   <a class="skip-link" href="#content">Skip to content</a>
   <div class="site-shell">
     <header class="site-header">
       <div class="site-header__inner">
         <a class="brand" href="{{ '/' | relative_url }}">
-          {% unless page.url == '/' %}
-            <span class="brand__back" aria-hidden="true">&larr;</span>
-          {% endunless %}
-          <span class="brand__label">JD GARDNER</span>
+          <span class="brand__label">JD Gardner</span>
         </a>
         <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
           <span class="mobile-nav-toggle__bar" aria-hidden="true"></span>
@@ -48,10 +45,10 @@
           <span class="mobile-nav-toggle__bar" aria-hidden="true"></span>
         </button>
         <nav class="site-nav" id="site-nav" aria-label="Primary">
-          <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Work</a>
-          <a href="{{ '/patents/' | relative_url }}"{% if page.url == '/patents/' %} aria-current="page"{% endif %}>Patents</a>
-          <a href="https://docs.google.com/document/d/1lRuAd0iifhfFAMiyVhoERG4ir7q6yOqr499uZydKmjA/view" target="_blank" rel="noopener noreferrer">R&eacute;sum&eacute;</a>
-          <a href="{{ '/info/' | relative_url }}"{% if page.url == '/info/' %} aria-current="page"{% endif %}>About</a>
+          <a href="{{ '/' | relative_url }}" data-nav-label="Work"{% if page.url == '/' %} aria-current="page"{% endif %}>Work</a>
+          <a href="{{ '/patents/' | relative_url }}" data-nav-label="Patents"{% if page.url == '/patents/' %} aria-current="page"{% endif %}>Patents</a>
+          <a href="https://docs.google.com/document/d/1lRuAd0iifhfFAMiyVhoERG4ir7q6yOqr499uZydKmjA/view" data-nav-label="R&eacute;sum&eacute;" target="_blank" rel="noopener noreferrer">R&eacute;sum&eacute;</a>
+          <a href="{{ '/info/' | relative_url }}" data-nav-label="About"{% if page.url == '/info/' %} aria-current="page"{% endif %}>About</a>
         </nav>
       </div>
     </header>

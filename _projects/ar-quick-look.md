@@ -1,12 +1,13 @@
 ---
 title: AR Quick Look
-order: 5
+order: 2
 summary: Contributed to AR Quick Look by developing HDRI environments for in-view lighting and creating USDZ sample assets to support realistic rendering and developer adoption.
 thumb: /assets/ARQL/arql_thumbnail.webm
 hero: /assets/ARQL/ARQL_logo.jpg
 year: "2018"
 client: Apple
 tile: landscape-short
+tile_fit: contain
 gallery:
   - src: /assets/ARQL/ARQL_01.jpg
     alt: AR Quick Look example in use
