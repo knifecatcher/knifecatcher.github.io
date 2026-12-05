@@ -54,6 +54,10 @@ const activateVideo = (video) => {
   const shouldPlayWhenReady = video.dataset.playWhenReady === "true";
 
   const attemptPlay = () => {
+    if (video.dataset.playWhenReady !== "true") {
+      return;
+    }
+
     const playAttempt = video.play();
     if (playAttempt && typeof playAttempt.catch === "function") {
       playAttempt.catch(() => {});
@@ -168,6 +172,10 @@ if (hoverVideos.length && !prefersReducedMotion && useHoverHomeVideos) {
 
       if (!trigger) {
         return;
+      }
+
+      if (video.poster) {
+        video.addEventListener("playing", () => video.classList.add("has-played"), { once: true });
       }
 
       trigger.addEventListener("mouseenter", () => {

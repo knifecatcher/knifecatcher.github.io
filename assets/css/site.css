@@ -466,6 +466,16 @@ h3 {
   display: block;
 }
 
+.project-card__video--desktop[poster] {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+}
+
+.project-card__video--desktop[poster].has-played {
+  visibility: visible;
+}
+
 .no-js .project-card__poster--mobile {
   display: block;
 }
